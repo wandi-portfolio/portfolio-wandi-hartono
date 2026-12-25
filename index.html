@@ -1,39 +1,444 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#102f32" />
-  <meta name="description" content="Portofolio Wandi Hartono — Warehouse & Inventory Management, serta pengembangan AERO WMS." />
-  <title>Wandi Hartono | WMS & Inventory Specialist</title>
-  <style>
-    :root{--bg:#f3f6f3;--ink:#172b2b;--muted:#657572;--green:#12383a;--green2:#1e6260;--mint:#dcebe4;--line:#dce5df;--white:#fff;--gold:#d6b879;--shadow:0 18px 50px rgba(15,45,43,.09)}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
-    header{position:sticky;top:0;z-index:10;background:rgba(16,47,50,.96);backdrop-filter:blur(12px);color:#fff;border-bottom:1px solid rgba(255,255,255,.1)}.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:850;letter-spacing:.04em}.brand span{color:var(--gold)}nav{display:flex;gap:24px;font-size:13px;color:#d7e4df}nav a:hover{color:#fff}.menu{display:none;background:none;border:1px solid #547170;color:#fff;padding:8px 12px;border-radius:9px}
-    .hero{background:radial-gradient(circle at 75% 25%,#245858 0,#173f40 34%,#102f32 72%);color:#fff;padding:76px 0 82px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;align-items:center;gap:54px}.eyebrow{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(255,255,255,.24);padding:7px 12px;border-radius:99px;color:#d9e8e2;font-size:11px;letter-spacing:.12em;text-transform:uppercase}.dot{width:7px;height:7px;border-radius:50%;background:#9bd1b7}.hero h1{font-size:clamp(42px,6vw,72px);line-height:1.04;letter-spacing:-.055em;margin:22px 0 14px}.hero h1 span{color:#c8dfd2}.role{font-size:clamp(16px,2vw,21px);font-weight:650;color:#d9e8e2;margin:0 0 18px}.hero p{color:#c2d4ce;max-width:590px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:10px;font-weight:700;font-size:13px;background:#d9e9df;color:#123638}.btn.outline{background:transparent;color:#fff;border:1px solid #78918b}.portrait{position:relative;max-width:390px;margin-left:auto}.portrait:before{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid rgba(219,237,226,.42);border-radius:22px}.portrait img{position:relative;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 30%;border-radius:20px;box-shadow:0 25px 70px #071c1c80}
-    section{padding:82px 0}.section-head{max-width:700px;margin-bottom:34px}.kicker{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--green2);font-weight:800}.section-head h2{font-size:clamp(30px,4vw,43px);letter-spacing:-.04em;line-height:1.15;margin:9px 0 12px}.section-head p,.muted{color:var(--muted)}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:-34px;position:relative}.stat{background:#fff;padding:22px 24px;border:1px solid var(--line);border-radius:15px;box-shadow:var(--shadow)}.stat strong{display:block;font-size:32px;line-height:1.1;color:var(--green)}.stat span{font-size:12px;color:var(--muted)}
-    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:start}.panel{background:#fff;border:1px solid var(--line);border-radius:17px;padding:26px;box-shadow:var(--shadow)}.panel h3{margin:0 0 12px;font-size:19px}.facts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}.fact{padding:14px;background:#f4f8f5;border-radius:11px}.fact b{display:block;font-size:12px}.fact span{font-size:12px;color:var(--muted)}
-    .skills{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.skill{padding:16px;background:#fff;border:1px solid var(--line);border-radius:12px;font-size:13px;font-weight:650}.skill:before{content:"✓";color:var(--green2);font-weight:900;margin-right:9px}
-    .experience{border-left:2px solid #b9d2c7;padding:0 0 0 26px;position:relative}.experience:before{content:"";position:absolute;left:-7px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--green2);border:3px solid var(--bg)}.experience h3{margin:0;font-size:20px}.meta{font-size:13px;color:var(--green2);font-weight:700}.experience ul{padding-left:19px;color:var(--muted)}.experience li{margin:7px 0}
-    .project{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:center;background:#fff;border:1px solid var(--line);padding:18px;border-radius:18px;box-shadow:var(--shadow)}.project img{width:100%;display:block;border-radius:11px;border:1px solid var(--line)}.project h3{font-size:25px;margin:8px 0}.tagrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:17px}.tag{font-size:11px;padding:6px 10px;border-radius:99px;background:var(--mint);color:#24534b;font-weight:700}.project-list{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}.mini-project{background:#fff;border:1px solid var(--line);padding:14px;border-radius:15px}.mini-project img{width:100%;height:190px;object-fit:cover;border-radius:10px}.mini-project h4{margin:10px 0 4px}.mini-project p{font-size:13px;color:var(--muted);margin:0}
-    .gallery{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:13px}.gallery figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}.gallery img{width:100%;height:230px;object-fit:cover;display:block}.gallery figcaption{padding:11px 13px;font-size:12px;font-weight:700}.contact{background:var(--green);color:#fff}.contact .section-head p{color:#c7d8d1}.contact-card{display:flex;justify-content:space-between;align-items:center;gap:20px;border:1px solid #54716c;border-radius:16px;padding:22px}.contact-links{display:flex;flex-wrap:wrap;gap:10px}.contact-links a{padding:10px 13px;background:#e0eee5;color:#123638;border-radius:9px;font-weight:750;font-size:12px}.contact-note{font-size:12px;color:#c3d5ce;margin-top:18px}footer{padding:22px 0;background:#0b2527;color:#a9bfba;font-size:12px}.foot{display:flex;justify-content:space-between;gap:16px}
-    @media(max-width:800px){nav{display:none;position:absolute;top:72px;left:0;right:0;background:#102f32;padding:18px 22px;flex-direction:column;gap:15px}.nav.open nav{display:flex}.menu{display:block}.hero-grid,.about-grid,.project{grid-template-columns:1fr}.portrait{margin:10px auto 0;max-width:300px}.stats{grid-template-columns:1fr 1fr}.skills{grid-template-columns:1fr 1fr}.gallery{grid-template-columns:1fr 1fr}.gallery figure:first-child{grid-column:span 2}.contact-card{align-items:flex-start;flex-direction:column}}
-    @media(max-width:480px){.wrap{width:min(100% - 28px,1120px)}section{padding:62px 0}.hero{padding:56px 0 70px}.stats{grid-template-columns:1fr 1fr;gap:9px}.stat{padding:16px}.stat strong{font-size:27px}.facts,.project-list{grid-template-columns:1fr}.skills{grid-template-columns:1fr 1fr}.gallery{grid-template-columns:1fr}.gallery figure:first-child{grid-column:auto}.gallery img{height:220px}.foot{flex-direction:column}}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102f32">
+<meta name="description" content="Portofolio Wandi Hartono — Warehouse & Inventory Management dan pengembangan AERO WMS.">
+<title>Wandi Hartono | WMS & Inventory Specialist</title>
+
+<style>
+:root{
+--bg:#f3f6f3;--ink:#172b2b;--muted:#657572;
+--green:#12383a;--green2:#1e6260;--mint:#dcebe4;
+--line:#dce5df;--white:#fff;--gold:#d6b879;
+--shadow:0 18px 50px rgba(15,45,43,.09)
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+margin:0;background:var(--bg);color:var(--ink);
+font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+line-height:1.65
+}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+
+header{
+position:sticky;top:0;z-index:10;
+background:rgba(16,47,50,.96);
+color:#fff;border-bottom:1px solid rgba(255,255,255,.1)
+}
+.nav{
+height:72px;display:flex;align-items:center;
+justify-content:space-between;gap:24px
+}
+.brand{font-weight:850;letter-spacing:.04em}
+.brand span{color:var(--gold)}
+nav{display:flex;gap:24px;font-size:13px;color:#d7e4df}
+nav a:hover{color:#fff}
+.menu{
+display:none;background:none;border:1px solid #547170;
+color:#fff;padding:8px 12px;border-radius:9px
+}
+
+.hero{
+background:radial-gradient(circle at 75% 25%,#245858 0,#173f40 34%,#102f32 72%);
+color:#fff;padding:76px 0 82px;overflow:hidden
+}
+.hero-grid{
+display:grid;grid-template-columns:1.12fr .88fr;
+align-items:center;gap:54px
+}
+.eyebrow{
+display:inline-flex;align-items:center;gap:9px;
+border:1px solid rgba(255,255,255,.24);
+padding:7px 12px;border-radius:99px;
+color:#d9e8e2;font-size:11px;letter-spacing:.12em
+}
+.dot{width:7px;height:7px;border-radius:50%;background:#9bd1b7}
+.hero h1{
+font-size:clamp(42px,6vw,72px);line-height:1.04;
+letter-spacing:-.055em;margin:22px 0 14px
+}
+.hero h1 span{color:#c8dfd2}
+.role{font-size:clamp(16px,2vw,21px);font-weight:650;color:#d9e8e2}
+.hero p{color:#c2d4ce;max-width:590px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{
+display:inline-flex;align-items:center;justify-content:center;
+padding:12px 18px;border-radius:10px;font-weight:700;
+font-size:13px;background:#d9e9df;color:#123638
+}
+.btn.outline{background:transparent;color:#fff;border:1px solid #78918b}
+.portrait{position:relative;max-width:390px;margin-left:auto}
+.portrait:before{
+content:"";position:absolute;inset:18px -18px -18px 18px;
+border:1px solid rgba(219,237,226,.42);border-radius:22px
+}
+.portrait img{
+position:relative;width:100%;aspect-ratio:4/5;
+object-fit:cover;object-position:center 30%;
+border-radius:20px;box-shadow:0 25px 70px #071c1c80
+}
+
+section{padding:82px 0}
+.section-head{max-width:700px;margin-bottom:34px}
+.kicker{
+font-size:11px;letter-spacing:.16em;
+text-transform:uppercase;color:var(--green2);font-weight:800
+}
+.section-head h2{
+font-size:clamp(30px,4vw,43px);letter-spacing:-.04em;
+line-height:1.15;margin:9px 0 12px
+}
+.section-head p,.muted{color:var(--muted)}
+.stats{
+display:grid;grid-template-columns:repeat(3,1fr);
+gap:16px;margin-top:-34px;position:relative
+}
+.stat{
+background:#fff;padding:22px 24px;
+border:1px solid var(--line);border-radius:15px;
+box-shadow:var(--shadow)
+}
+.stat strong{display:block;font-size:32px;line-height:1.1;color:var(--green)}
+.stat span{font-size:12px;color:var(--muted)}
+
+.about-grid{
+display:grid;grid-template-columns:1fr 1fr;
+gap:42px;align-items:start
+}
+.panel{
+background:#fff;border:1px solid var(--line);
+border-radius:17px;padding:26px;box-shadow:var(--shadow)
+}
+.panel h3{margin:0 0 12px;font-size:19px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}
+.fact{padding:14px;background:#f4f8f5;border-radius:11px}
+.fact b{display:block;font-size:12px}
+.fact span{font-size:12px;color:var(--muted)}
+
+.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.skill{
+padding:16px;background:#fff;border:1px solid var(--line);
+border-radius:12px;font-size:13px;font-weight:650
+}
+.skill:before{content:"✓";color:var(--green2);font-weight:900;margin-right:9px}
+
+.experience{
+border-left:2px solid #b9d2c7;
+padding:0 0 0 26px;position:relative
+}
+.experience:before{
+content:"";position:absolute;left:-7px;top:7px;
+width:12px;height:12px;border-radius:50%;
+background:var(--green2);border:3px solid var(--bg)
+}
+.experience h3{margin:0;font-size:20px}
+.meta{font-size:13px;color:var(--green2);font-weight:700}
+.experience ul{padding-left:19px;color:var(--muted)}
+.experience li{margin:7px 0}
+
+.project{
+display:grid;grid-template-columns:1fr 1fr;
+gap:26px;align-items:center;background:#fff;
+border:1px solid var(--line);padding:18px;
+border-radius:18px;box-shadow:var(--shadow)
+}
+.project img{width:100%;display:block;border-radius:11px;border:1px solid var(--line)}
+.project h3{font-size:25px;margin:8px 0}
+.tagrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:17px}
+.tag{
+font-size:11px;padding:6px 10px;border-radius:99px;
+background:var(--mint);color:#24534b;font-weight:700
+}
+.project-list{
+display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px
+}
+.mini-project{
+background:#fff;border:1px solid var(--line);
+padding:14px;border-radius:15px
+}
+.mini-project img{
+width:100%;height:190px;object-fit:cover;border-radius:10px
+}
+.mini-project h4{margin:10px 0 4px}
+.mini-project p{font-size:13px;color:var(--muted);margin:0}
+
+.gallery{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:13px}
+.gallery figure{
+margin:0;background:#fff;border:1px solid var(--line);
+border-radius:14px;overflow:hidden
+}
+.gallery img{width:100%;height:230px;object-fit:cover;display:block}
+.gallery figcaption{padding:11px 13px;font-size:12px;font-weight:700}
+
+.contact{background:var(--green);color:#fff}
+.contact .section-head p{color:#c7d8d1}
+.contact-card{
+display:flex;justify-content:space-between;align-items:center;
+gap:20px;border:1px solid #54716c;border-radius:16px;padding:22px
+}
+.contact-links{display:flex;flex-wrap:wrap;gap:10px}
+.contact-links a{
+padding:10px 13px;background:#e0eee5;color:#123638;
+border-radius:9px;font-weight:750;font-size:12px
+}
+.contact-note{font-size:12px;color:#c3d5ce;margin-top:18px}
+footer{padding:22px 0;background:#0b2527;color:#a9bfba;font-size:12px}
+.foot{display:flex;justify-content:space-between;gap:16px}
+
+@media(max-width:800px){
+nav{
+display:none;position:absolute;top:72px;left:0;right:0;
+background:#102f32;padding:18px 22px;flex-direction:column;gap:15px
+}
+.nav.open nav{display:flex}
+.menu{display:block}
+.hero-grid,.about-grid,.project{grid-template-columns:1fr}
+.portrait{margin:10px auto 0;max-width:300px}
+.stats{grid-template-columns:1fr 1fr}
+.skills{grid-template-columns:1fr 1fr}
+.gallery{grid-template-columns:1fr 1fr}
+.gallery figure:first-child{grid-column:span 2}
+.contact-card{align-items:flex-start;flex-direction:column}
+}
+@media(max-width:480px){
+.wrap{width:min(100% - 28px,1120px)}
+section{padding:62px 0}
+.hero{padding:56px 0 70px}
+.stats{grid-template-columns:1fr 1fr;gap:9px}
+.stat{padding:16px}
+.stat strong{font-size:27px}
+.facts,.project-list{grid-template-columns:1fr}
+.skills{grid-template-columns:1fr 1fr}
+.gallery{grid-template-columns:1fr}
+.gallery figure:first-child{grid-column:auto}
+.gallery img{height:220px}
+.foot{flex-direction:column}
+}
+</style>
 </head>
+
 <body>
-<header><div class="wrap nav" id="nav"><a class="brand" href="#home">WANDI <span>HARTONO</span></a><nav><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav><button class="menu" id="menu" aria-label="Buka menu">Menu</button></div></header>
+<header>
+<div class="wrap nav" id="nav">
+<a class="brand" href="#home">WANDI <span>HARTONO</span></a>
+<nav>
+<a href="#about">About</a>
+<a href="#experience">Experience</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</nav>
+<button class="menu" id="menu" aria-label="Buka menu">Menu</button>
+</div>
+</header>
+
 <main>
-  <section class="hero" id="home"><div class="wrap hero-grid"><div><span class="eyebrow"><i class="dot"></i> WAREHOUSE • INVENTORY • WMS</span><h1>Wandi<br><span>Hartono.</span></h1><div class="role">WMS Developer | Warehouse & Inventory Specialist</div><p>Berpengalaman dalam operasional warehouse dan pengelolaan inventory, serta membangun AERO WMS menggunakan Google Apps Script dan Google Sheets.</p><div class="actions"><a class="btn" href="#projects">Lihat Proyek</a><a class="btn outline" href="#contact">Hubungi Saya</a></div></div><div class="portrait"><img src="assets/profile.webp" alt="Foto profil Wandi Hartono"></div></div></section>
-  <div class="wrap"><div class="stats"><div class="stat"><strong>2+ Tahun</strong><span>Pengalaman warehouse</span></div><div class="stat"><strong>1.500 SKU</strong><span>Pengelolaan barang</span></div><div class="stat"><strong>4 Gudang</strong><span>Gudang aktif dalam pengalaman kerja</span></div></div></div>
-  <section id="about"><div class="wrap about-grid"><div class="section-head"><span class="kicker">About Me</span><h2>Mengenal Wandi Hartono</h2><p>Saya adalah Staff Warehouse dengan pengalaman di perusahaan grosir impor elektronik. Terbiasa menangani proses inbound, picking B2B, pengecekan barang, packing, outbound, FIFO, serta pencatatan dan pengendalian stok.</p><p>Saya juga mengembangkan AERO WMS menggunakan Google Apps Script dan Google Sheets untuk membantu pengelolaan data inventory.</p></div><div class="panel"><h3>Informasi Profesional</h3><div class="facts"><div class="fact"><b>Lokasi</b><span>Tangerang Selatan, Banten</span></div><div class="fact"><b>Fokus</b><span>Warehouse & Inventory</span></div><div class="fact"><b>Tools</b><span>Google Sheets, Apps Script</span></div><div class="fact"><b>Software</b><span>Accurate Online</span></div></div></div></div></section>
-  <section id="experience" style="background:#eaf1ec"><div class="wrap"><div class="section-head"><span class="kicker">Experience</span><h2>Pengalaman Pekerjaan</h2></div><div class="experience"><h3>Staff Warehouse — PT. Asteros Sinar Teknologi</h3><div class="meta">Maret 2025 – Sekarang · Taman Tekno X, BSD Serpong</div><p class="muted">Perusahaan grosir impor elektronik. Brand yang ditangani antara lain Ugreen, Mcdodo, Usams, Baseus, Deerma, dan Onprime.</p><ul><li>Melaksanakan penerimaan barang masuk (inbound).</li><li>Menyiapkan pesanan konsumen berdasarkan invoice atau nota (picking B2B).</li><li>Memeriksa kode barang, nama, jumlah, warna, dan jenis barang sebelum pengiriman.</li><li>Melakukan packing dan menempatkan barang sesuai ekspedisi yang diminta.</li><li>Menyiapkan alamat dan surat jalan untuk pengiriman.</li><li>Mengelola barang menggunakan metode FIFO serta memperbarui denah gudang melalui spreadsheet.</li><li>Mengelola data barang masuk dan backup data stok menggunakan spreadsheet serta melakukan penerimaan barang di Accurate Online.</li><li>Input data barang keluar dari gudang Buffer dan hasil cycle count sebagai acuan stock opname.</li></ul></div></div></section>
-  <section id="skills"><div class="wrap"><div class="section-head"><span class="kicker">Skills</span><h2>Keahlian</h2><p>Keahlian berdasarkan pengalaman kerja dan informasi yang tercantum dalam CV.</p></div><div class="skills"><div class="skill">Inventory Management</div><div class="skill">Stock Opname & Cycle Count</div><div class="skill">FIFO</div><div class="skill">Picking & Packing</div><div class="skill">Accurate Online</div><div class="skill">Google Sheets / Spreadsheet</div><div class="skill">Surat Jalan</div><div class="skill">Manajemen Gudang</div><div class="skill">Google Apps Script</div><div class="skill">WMS Development</div></div></div></section>
-  <section id="projects" style="background:#eaf1ec"><div class="wrap"><div class="section-head"><span class="kicker">Featured Projects</span><h2>Proyek & Sistem</h2><p>Dokumentasi sistem yang dibuat dan digunakan dalam pengelolaan inventory.</p></div><article class="project"><div><span class="kicker">Project 01</span><h3>AERO WMS</h3><p class="muted">Warehouse Management System yang dikembangkan menggunakan Google Apps Script dan Google Sheets. Dashboard yang ditampilkan merupakan dokumentasi sistem AERO WMS.</p><div class="tagrow"><span class="tag">Google Apps Script</span><span class="tag">Google Sheets</span><span class="tag">Inventory</span><span class="tag">Multi-gudang</span></div></div><div><img src="assets/aero-wms-dashboard.webp" alt="Dashboard AERO WMS"></div></article><div class="project-list"><article class="mini-project"><img src="assets/google-sheets-stock.webp" alt="Spreadsheet laporan stok gudang"><h4>Spreadsheet Laporan Stok Gudang</h4><p>Sistem pencatatan stok dengan kolom Open Stock, IN, OUT, Close Stock, dan satuan KOLI.</p></article><article class="mini-project"><img src="assets/warehouse-main.webp" alt="Area gudang"><h4>Operasional Warehouse</h4><p>Dokumentasi area penyimpanan dan penataan barang di gudang.</p></article></div></div></section>
-  <section id="gallery"><div class="wrap"><div class="section-head"><span class="kicker">Work Documentation</span><h2>Dokumentasi Gudang</h2><p>Foto dokumentasi area gudang dan kegiatan stock opname yang dibagikan untuk portofolio.</p></div><div class="gallery"><figure><img src="assets/stock-opname.webp" alt="Dokumentasi kegiatan stock opname"><figcaption>Dokumentasi stock opname berskala besar</figcaption></figure><figure><img src="assets/warehouse-rack-d.webp" alt="Rak penyimpanan gudang"><figcaption>Area rak penyimpanan</figcaption></figure><figure><img src="assets/warehouse-racks.webp" alt="Area rak dan barang"><figcaption>Penataan barang di area gudang</figcaption></figure></div></div></section>
-  <section id="contact" class="contact"><div class="wrap"><div class="section-head"><span class="kicker" style="color:#b9d8c8">Contact</span><h2>Terhubung dengan Saya</h2><p>Silakan hubungi saya melalui kontak berikut untuk diskusi profesional dan kesempatan kerja.</p></div><div class="contact-card"><div><h3 style="margin:0 0 5px">Wandi Hartono</h3><div style="color:#c3d5ce;font-size:13px">Tangerang Selatan, Banten</div></div><div class="contact-links"><a href="mailto:wandihartono901@gmail.com">Email</a><a href="https://wa.me/6285692614845" target="_blank" rel="noopener">WhatsApp</a><a href="https://linkedin.com/in/Wandy-Hartono" target="_blank" rel="noopener">LinkedIn</a></div></div><div class="contact-note">Pendidikan: Pondok Pesantren Al-Ashriyyah Nurul Iman Islamic Boarding School (2021–2024) · SMP Negeri 1 Kisam Ilir (2018–2021).</div></div></section>
+<section class="hero" id="home">
+<div class="wrap hero-grid">
+<div>
+<span class="eyebrow"><i class="dot"></i> WAREHOUSE • INVENTORY • WMS</span>
+<h1>Wandi<br><span>Hartono.</span></h1>
+<div class="role">WMS Developer | Warehouse & Inventory Specialist</div>
+<p>Berpengalaman dalam operasional warehouse dan pengelolaan inventory, serta membangun AERO WMS menggunakan Google Apps Script dan Google Sheets.</p>
+<div class="actions">
+<a class="btn" href="#projects">Lihat Proyek</a>
+<a class="btn outline" href="#contact">Hubungi Saya</a>
+</div>
+</div>
+<div class="portrait">
+<img src="profile.webp" alt="Foto profil Wandi Hartono">
+</div>
+</div>
+</section>
+
+<div class="wrap">
+<div class="stats">
+<div class="stat"><strong>2+ Tahun</strong><span>Pengalaman warehouse</span></div>
+<div class="stat"><strong>1.500 SKU</strong><span>Pengelolaan barang</span></div>
+<div class="stat"><strong>4 Gudang</strong><span>Gudang aktif dalam pengalaman kerja</span></div>
+</div>
+</div>
+
+<section id="about">
+<div class="wrap about-grid">
+<div class="section-head">
+<span class="kicker">About Me</span>
+<h2>Mengenal Wandi Hartono</h2>
+<p>Saya adalah Staff Warehouse dengan pengalaman di perusahaan grosir impor elektronik. Terbiasa menangani proses inbound, picking B2B, pengecekan barang, packing, outbound, FIFO, serta pencatatan dan pengendalian stok.</p>
+<p>Saya juga mengembangkan AERO WMS menggunakan Google Apps Script dan Google Sheets untuk membantu pengelolaan data inventory.</p>
+</div>
+<div class="panel">
+<h3>Informasi Profesional</h3>
+<div class="facts">
+<div class="fact"><b>Lokasi</b><span>Tangerang Selatan, Banten</span></div>
+<div class="fact"><b>Fokus</b><span>Warehouse & Inventory</span></div>
+<div class="fact"><b>Tools</b><span>Google Sheets, Apps Script</span></div>
+<div class="fact"><b>Software</b><span>Accurate Online</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="experience" style="background:#eaf1ec">
+<div class="wrap">
+<div class="section-head">
+<span class="kicker">Experience</span>
+<h2>Pengalaman Pekerjaan</h2>
+</div>
+<div class="experience">
+<h3>Staff Warehouse — PT. Asteros Sinar Teknologi</h3>
+<div class="meta">Maret 2025 – Sekarang · Taman Tekno X, BSD Serpong</div>
+<p class="muted">Perusahaan grosir impor elektronik. Brand yang ditangani antara lain Ugreen, Mcdodo, Usams, Baseus, Deerma, dan Onprime.</p>
+<ul>
+<li>Melaksanakan penerimaan barang masuk (inbound).</li>
+<li>Menyiapkan pesanan konsumen berdasarkan invoice atau nota (picking B2B).</li>
+<li>Memeriksa kode barang, nama, jumlah, warna, dan jenis barang sebelum pengiriman.</li>
+<li>Melakukan packing dan menempatkan barang sesuai ekspedisi yang diminta.</li>
+<li>Menyiapkan alamat dan surat jalan untuk pengiriman.</li>
+<li>Mengelola barang menggunakan metode FIFO serta memperbarui denah gudang melalui spreadsheet.</li>
+<li>Mengelola data barang masuk dan backup data stok menggunakan spreadsheet serta melakukan penerimaan barang di Accurate Online.</li>
+<li>Input data barang keluar dari gudang Buffer dan hasil cycle count sebagai acuan stock opname.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="skills">
+<div class="wrap">
+<div class="section-head">
+<span class="kicker">Skills</span>
+<h2>Keahlian</h2>
+<p>Keahlian berdasarkan pengalaman kerja dan informasi yang tercantum dalam CV.</p>
+</div>
+<div class="skills">
+<div class="skill">Inventory Management</div>
+<div class="skill">Stock Opname & Cycle Count</div>
+<div class="skill">FIFO</div>
+<div class="skill">Picking & Packing</div>
+<div class="skill">Accurate Online</div>
+<div class="skill">Google Sheets / Spreadsheet</div>
+<div class="skill">Surat Jalan</div>
+<div class="skill">Manajemen Gudang</div>
+<div class="skill">Google Apps Script</div>
+<div class="skill">WMS Development</div>
+</div>
+</div>
+</section>
+
+<section id="projects" style="background:#eaf1ec">
+<div class="wrap">
+<div class="section-head">
+<span class="kicker">Featured Projects</span>
+<h2>Proyek & Sistem</h2>
+<p>Dokumentasi sistem yang dibuat dan digunakan dalam pengelolaan inventory.</p>
+</div>
+
+<article class="project">
+<div>
+<span class="kicker">Project 01</span>
+<h3>AERO WMS</h3>
+<p class="muted">Warehouse Management System yang dikembangkan menggunakan Google Apps Script dan Google Sheets. Dashboard yang ditampilkan merupakan dokumentasi sistem AERO WMS.</p>
+<div class="tagrow">
+<span class="tag">Google Apps Script</span>
+<span class="tag">Google Sheets</span>
+<span class="tag">Inventory</span>
+<span class="tag">Multi-gudang</span>
+</div>
+</div>
+<div>
+<img src="aero-wms-dashboard.webp" alt="Dashboard AERO WMS">
+</div>
+</article>
+
+<div class="project-list">
+<article class="mini-project">
+<img src="google-sheets-stock.webp" alt="Spreadsheet laporan stok gudang">
+<h4>Spreadsheet Laporan Stok Gudang</h4>
+<p>Sistem pencatatan stok dengan kolom Open Stock, IN, OUT, Close Stock, dan satuan KOLI.</p>
+</article>
+<article class="mini-project">
+<img src="warehouse-main.webp" alt="Area gudang">
+<h4>Operasional Warehouse</h4>
+<p>Dokumentasi area penyimpanan dan penataan barang di gudang.</p>
+</article>
+</div>
+</div>
+</section>
+
+<section id="gallery">
+<div class="wrap">
+<div class="section-head">
+<span class="kicker">Work Documentation</span>
+<h2>Dokumentasi Gudang</h2>
+<p>Foto dokumentasi area gudang dan kegiatan stock opname yang dibagikan untuk portofolio.</p>
+</div>
+<div class="gallery">
+<figure>
+<img src="stock-opname.webp" alt="Dokumentasi kegiatan stock opname">
+<figcaption>Dokumentasi stock opname berskala besar</figcaption>
+</figure>
+<figure>
+<img src="warehouse-rack-d.webp" alt="Rak penyimpanan gudang">
+<figcaption>Area rak penyimpanan</figcaption>
+</figure>
+<figure>
+<img src="warehouse-racks.webp" alt="Area rak dan barang">
+<figcaption>Penataan barang di area gudang</figcaption>
+</figure>
+</div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<div class="wrap">
+<div class="section-head">
+<span class="kicker" style="color:#b9d8c8">Contact</span>
+<h2>Terhubung dengan Saya</h2>
+<p>Silakan hubungi saya melalui kontak berikut untuk diskusi profesional dan kesempatan kerja.</p>
+</div>
+<div class="contact-card">
+<div>
+<h3 style="margin:0 0 5px">Wandi Hartono</h3>
+<div style="color:#c3d5ce;font-size:13px">Tangerang Selatan, Banten</div>
+</div>
+<div class="contact-links">
+<a href="mailto:wandihartono901@gmail.com">Email</a>
+<a href="https://wa.me/6285692614845" target="_blank" rel="noopener">WhatsApp</a>
+<a href="https://linkedin.com/in/Wandy-Hartono" target="_blank" rel="noopener">LinkedIn</a>
+</div>
+</div>
+<div class="contact-note">
+Pendidikan: Pondok Pesantren Al-Ashriyyah Nurul Iman Islamic Boarding School (2021–2024) · SMP Negeri 1 Kisam Ilir (2018–2021).
+</div>
+</div>
+</section>
 </main>
-<footer><div class="wrap foot"><span>© <span id="year"></span> Wandi Hartono</span><span>Warehouse & Inventory · AERO WMS</span></div></footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear();document.getElementById('menu').addEventListener('click',()=>document.getElementById('nav').classList.toggle('open'));document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));</script>
+
+<footer>
+<div class="wrap foot">
+<span>© <span id="year"></span> Wandi Hartono</span>
+<span>Warehouse & Inventory · AERO WMS</span>
+</div>
+</footer>
+
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+
+document.getElementById('menu').addEventListener('click',()=>{
+document.getElementById('nav').classList.toggle('open');
+});
+
+document.querySelectorAll('nav a').forEach(a=>{
+a.addEventListener('click',()=>{
+document.getElementById('nav').classList.remove('open');
+});
+});
+</script>
 </body>
 </html>
